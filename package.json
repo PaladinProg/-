@@ -1,0 +1,16 @@
+{
+  "name": "materials-order-cli",
+  "version": "1.0.0",
+  "description": "Console app for creating construction materials orders with retention logic",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "cli",
+    "nodejs",
+    "json"
+  ],
+  "author": "",
+  "license": "MIT"
+}
